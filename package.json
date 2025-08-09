@@ -1,0 +1,22 @@
+{
+  "name": "git_pipline_prtice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kis1246-bit/git_pipline_prtice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kis1246-bit/git_pipline_prtice/issues"
+  },
+  "homepage": "https://github.com/Kis1246-bit/git_pipline_prtice#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.1"
+  }
+}
